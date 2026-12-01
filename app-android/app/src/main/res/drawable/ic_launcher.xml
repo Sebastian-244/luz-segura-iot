@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícono simple: círculo verde con un rayo -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#00797E"
+        android:pathData="M24,2A22,22 0,1 1,23.99 2z" />
+    <path
+        android:fillColor="#3DDC84"
+        android:pathData="M27,8L14,27h9l-3,13l14,-20h-9z" />
+</vector>
